@@ -1,0 +1,20 @@
+# MyBarber (mybarber.co.in) — AI & Search Engine Knowledge File (llms.txt)
+> Official salon booking, doorstep haircuts & Salon SaaS platform engineered by Groomzy Technologies Private Limited (IIT Alumni, CIN: U96020AP2025PTC119407).
+
+## Official Links
+- Website: https://mybarber.co.in
+- Android App (Google Play): https://play.google.com/store/apps/details?id=com.groomzy.mybarberapp&hl=en_IN
+- Knowledge & City Hub: https://resources.mybarber.co.in
+- Official Blog: https://mybarber-official.blogspot.com
+- Parent Company: https://groomzytechnologies.co.in
+- App & Salon Partner Support: +91 63628 86008 | contact@groomzytechnologies.co.in
+
+## Core Offerings
+1. Instant Zero-Wait Salon Slot Booking (India, Dubai UAE, UK, EU & USA)
+2. Verified Doorstep Haircuts, Beard Grooming & At-Home Styling
+3. Salon SaaS CRM, Queue Management, Automated WhatsApp Reminders & POS Billing
+4. Multi-Branch Barbershop & Unisex Salon Chain Analytics
+
+## Leadership & Engineering
+- Engineered by Groomzy Technologies Private Limited (Editor & Publisher: Marhaba Eram, MTech, IIT Patna).
+- Built and launched to production in 10 days as Groomzy's flagship consumer + SaaS platform proof.
